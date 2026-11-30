@@ -193,6 +193,108 @@ h1.wp-block-site-title {
     display: none !important;
   }
 }
+/*-----------------------------
+* Responsive Breakpoints
+* 783px + 			Tablet +
+* 0px - 782px       Tablet
+* 601px - 782px     SmartPhone - Tablet
+* 601px +           SmartPhone +
+* 0px - 600px       SmartPhone
+------------------------------*/
+.content-normal {
+  align-content: normal;
+}
+
+.content-center {
+  align-content: center;
+}
+
+.content-start {
+  align-content: flex-start;
+}
+
+.content-end {
+  align-content: flex-end;
+}
+
+.content-between {
+  align-content: space-between;
+}
+
+.content-around {
+  align-content: space-around;
+}
+
+.content-evenly {
+  align-content: space-evenly;
+}
+
+.content-baseline {
+  align-content: baseline;
+}
+
+.content-stretch {
+  align-content: stretch;
+}
+
+@media only screen and (max-width: 782px) {
+  .md\:content-normal {
+    align-content: normal;
+  }
+  .md\:content-center {
+    align-content: center;
+  }
+  .md\:content-start {
+    align-content: flex-start;
+  }
+  .md\:content-end {
+    align-content: flex-end;
+  }
+  .md\:content-between {
+    align-content: space-between;
+  }
+  .md\:content-around {
+    align-content: space-around;
+  }
+  .md\:content-evenly {
+    align-content: space-evenly;
+  }
+  .md\:content-baseline {
+    align-content: baseline;
+  }
+  .md\:content-stretch {
+    align-content: stretch;
+  }
+}
+@media only screen and (max-width:600px) {
+  .sm\:content-normal {
+    align-content: normal;
+  }
+  .sm\:content-center {
+    align-content: center;
+  }
+  .sm\:content-start {
+    align-content: flex-start;
+  }
+  .sm\:content-end {
+    align-content: flex-end;
+  }
+  .sm\:content-between {
+    align-content: space-between;
+  }
+  .sm\:content-around {
+    align-content: space-around;
+  }
+  .sm\:content-evenly {
+    align-content: space-evenly;
+  }
+  .sm\:content-baseline {
+    align-content: baseline;
+  }
+  .sm\:content-stretch {
+    align-content: stretch;
+  }
+}
 .aspect-ratio-16-9 {
   aspect-ratio: 16/9;
 }
@@ -835,14 +937,6 @@ h1.wp-block-site-title {
   }
 }
 /* Common Styles */
-/*-----------------------------
-* Responsive Breakpoints
-* 783px + 			Tablet +
-* 0px - 782px       Tablet
-* 601px - 782px     SmartPhone - Tablet
-* 601px +           SmartPhone +
-* 0px - 600px       SmartPhone
-------------------------------*/
 .wp-site-blocks input[type=button],
 .editor-styles-wrapper input[type=button] {
   border: none;
