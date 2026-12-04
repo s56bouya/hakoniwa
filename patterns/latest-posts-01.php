@@ -16,14 +16,18 @@
 
 	<!-- wp:query {"queryId":0,"query":{"perPage":3,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"exclude","inherit":false},"tagName":"section","align":"wide","layout":{"type":"constrained"}} -->
 	<section class="wp-block-query alignwide"><!-- wp:group {"align":"wide","style":{"spacing":{"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"}}},"layout":{"type":"constrained"}} -->
-	<div class="wp-block-group alignwide" style="padding-top:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40)"><!-- wp:post-template {"align":"wide","className":"archives","layout":{"type":"grid","columnCount":3}} -->
-	<!-- wp:post-featured-image {"isLink":true,"className":"aspect-ratio-16-9"} /-->
+	<div class="wp-block-group alignwide" style="padding-top:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40)"><!-- wp:post-template {"align":"wide","style":{"spacing":{"blockGap":"var:preset|spacing|80"}},"layout":{"type":"grid","columnCount":3,"minimumColumnWidth":"280px","autoFit":false}} -->
+	<!-- wp:group {"className":"content-start h-full","style":{"spacing":{"blockGap":"0.5em"}},"fontSize":"card","layout":{"type":"grid","autoFit":true,"columnCount":1,"minimumColumnWidth":"280px"}} -->
+	<div class="wp-block-group content-start h-full has-card-font-size"><!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/9","className":"overflow-hidden is-style-hakoniwa-featured-image-effect-zoom"} /-->
 
-	<!-- wp:post-title {"isLink":true,"style":{"typography":{"lineHeight":1.4}},"fontSize":"md"} /-->
+	<!-- wp:group {"className":"detail","style":{"spacing":{"blockGap":"0.25em"}},"layout":{"type":"flex","orientation":"vertical"}} -->
+	<div class="wp-block-group detail"><!-- wp:post-title {"isLink":true,"fontSize":"card-title"} /-->
 
-	<!-- wp:post-excerpt {"style":{"typography":{"lineHeight":1.6}},"fontSize":"2xs"} /-->
+	<!-- wp:post-excerpt {"style":{"typography":{"fontSize":"0.8em"}}} /-->
 
-	<!-- wp:post-date {"isLink":true,"style":{"typography":{"lineHeight":1.6}},"fontSize":"2xs"} /-->
+	<!-- wp:post-date {"isLink":true,"metadata":{"bindings":{"datetime":{"source":"core/post-data","args":{"field":"date"}}}},"style":{"typography":{"fontSize":"0.8em"}}} /--></div>
+	<!-- /wp:group --></div>
+	<!-- /wp:group -->
 	<!-- /wp:post-template -->
 
 	<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
