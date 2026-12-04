@@ -16,8 +16,8 @@
 		<!-- wp:cover {"dimRatio":50,"overlayColor":"tertiary","isDark":false,"align":"full","style":{"spacing":{"padding":{"right":"2rem","left":"2rem"}},"color":{"duotone":"unset"}},"layout":{"type":"constrained"}} -->
 		<div class="wp-block-cover alignfull is-light" style="padding-right:2rem;padding-left:2rem"><span aria-hidden="true" class="wp-block-cover__background has-tertiary-background-color has-background-dim"></span><div class="wp-block-cover__inner-container"><!-- wp:group {"align":"wide","style":{"spacing":{"padding":{"top":"0","bottom":"0"}}},"layout":{"type":"default"}} -->
 		<div class="wp-block-group alignwide" style="padding-top:0;padding-bottom:0">
-		<!-- wp:heading {"level":1,"className":"is-style-default","fontSize":"4xl"} -->
-		<h1 class="wp-block-heading is-style-default has-4-xl-font-size"><?php echo esc_html_x( 'Welcome to Block Theme Hakoniwa', 'Pattern:Main Visual 01', 'hakoniwa' ); ?></h1>
+		<!-- wp:heading {"level":1,"className":"is-style-default"} -->
+		<h1 class="wp-block-heading is-style-default"><?php echo esc_html_x( 'Welcome to Block Theme Hakoniwa', 'Pattern:Main Visual 01', 'hakoniwa' ); ?></h1>
 		<!-- /wp:heading -->
 		<!-- wp:paragraph -->
 		<p><?php echo esc_html_x( 'Use the blocks to create the website you want. First, use the site editor to customize the top page. Then, use the high-quality, highly practical “Hakoniwa Patterns” to streamline your content creation.', 'Pattern:Main Visual 01', 'hakoniwa' ); ?></p>
