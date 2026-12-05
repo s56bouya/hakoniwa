@@ -14,6 +14,7 @@ changelog:
       labels:
         - bug
         - fix
+        - tweak
     - title: ドキュメント (Documentation)
       labels:
         - documentation

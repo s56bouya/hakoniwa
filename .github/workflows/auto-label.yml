@@ -22,6 +22,7 @@ jobs:
               'feature':  'feature',
               'fix':      'bug',
               'bugfix':   'bug',
+              'tweak':    'tweak',
               'docs':     'documentation',
               'chore':    'chore',
               'refactor': 'refactor',

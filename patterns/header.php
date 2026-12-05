@@ -11,8 +11,8 @@
 
 ?>
 <!-- wp:group {"className":"hakoniwa-header","layout":{"inherit":true,"type":"constrained"}} -->
-<div id="header" class="wp-block-group hakoniwa-header"><!-- wp:group {"align":"wide","className":"hakoniwa-header-main-content","layout":{"type":"flex","justifyContent":"space-between"}} -->
-<div class="wp-block-group alignwide hakoniwa-header-main-content"><!-- wp:group {"style":{"spacing":{"blockGap":"1.5em"}},"layout":{"type":"flex"}} -->
+<div id="header" class="wp-block-group hakoniwa-header"><!-- wp:group {"align":"wide","className":"hakoniwa-header-main-content","layout":{"type":"flex","justifyContent":"space-between","flexWrap":"nowrap"}} -->
+<div class="wp-block-group alignwide hakoniwa-header-main-content"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
 <div class="wp-block-group"><!-- wp:site-logo {"width":64} /-->
 
 <!-- wp:site-title /--></div>
