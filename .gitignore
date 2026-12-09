@@ -6,6 +6,7 @@ node_modules/*
 dist/*
 .vscode/*
 .claude/
+/tests/
 
 # src file
 src/*
