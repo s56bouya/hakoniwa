@@ -486,3 +486,9 @@ msgstr "マーカーなし"
 #~ msgstr ""
 #~ "%1$s をご利用いただきありがとうございます。まずは <a class=‘button button-"
 #~ "primary’ href=%2$s>テーマ ホームページ</a> をご確認ください。"
+
+msgid "Corner Brackets"
+msgstr "カギカッコ（四隅）"
+
+msgid "Diagonal Brackets"
+msgstr "カギカッコ（対角）"
