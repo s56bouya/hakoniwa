@@ -1,0 +1,36 @@
+@use "../../variables" as *;
+
+// 四隅・対角のカギカッコ
+// 疑似要素を使わず background-image で描くため、背景色と併用できる
+[class*=is-style-#{$product-name}-frame-corner]{
+	--#{$product-name}-frame-corner-size: 1em;
+	--#{$product-name}-frame-corner-width: 1px;
+	--#{$product-name}-frame-corner-color: currentColor;
+	background-repeat: no-repeat;
+}
+
+:where([class*=is-style-#{$product-name}-frame-corner]){
+	padding: 1.5em 2em;
+}
+
+$line: linear-gradient(var(--#{$product-name}-frame-corner-color), var(--#{$product-name}-frame-corner-color));
+$h: var(--#{$product-name}-frame-corner-size) var(--#{$product-name}-frame-corner-width);
+$v: var(--#{$product-name}-frame-corner-width) var(--#{$product-name}-frame-corner-size);
+
+.is-style-#{$product-name}-frame-corner-01{
+	background-image: $line, $line, $line, $line, $line, $line, $line, $line;
+	background-position:
+		top left, top left,
+		top right, top right,
+		bottom left, bottom left,
+		bottom right, bottom right;
+	background-size: $h, $v, $h, $v, $h, $v, $h, $v;
+}
+
+.is-style-#{$product-name}-frame-corner-02{
+	background-image: $line, $line, $line, $line;
+	background-position:
+		top left, top left,
+		bottom right, bottom right;
+	background-size: $h, $v, $h, $v;
+}

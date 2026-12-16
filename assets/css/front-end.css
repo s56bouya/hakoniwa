@@ -12181,6 +12181,29 @@ ul[class*=is-style-hakoniwa-list].is-style-hakoniwa-list-no-marker {
     padding: 4em 1em 1em 1em;
   }
 }
+[class*=is-style-hakoniwa-frame-corner] {
+  --hakoniwa-frame-corner-size: 1em;
+  --hakoniwa-frame-corner-width: 1px;
+  --hakoniwa-frame-corner-color: currentColor;
+  background-repeat: no-repeat;
+}
+
+:where([class*=is-style-hakoniwa-frame-corner]) {
+  padding: 1.5em 2em;
+}
+
+.is-style-hakoniwa-frame-corner-01 {
+  background-image: linear-gradient(var(--hakoniwa-frame-corner-color), var(--hakoniwa-frame-corner-color)), linear-gradient(var(--hakoniwa-frame-corner-color), var(--hakoniwa-frame-corner-color)), linear-gradient(var(--hakoniwa-frame-corner-color), var(--hakoniwa-frame-corner-color)), linear-gradient(var(--hakoniwa-frame-corner-color), var(--hakoniwa-frame-corner-color)), linear-gradient(var(--hakoniwa-frame-corner-color), var(--hakoniwa-frame-corner-color)), linear-gradient(var(--hakoniwa-frame-corner-color), var(--hakoniwa-frame-corner-color)), linear-gradient(var(--hakoniwa-frame-corner-color), var(--hakoniwa-frame-corner-color)), linear-gradient(var(--hakoniwa-frame-corner-color), var(--hakoniwa-frame-corner-color));
+  background-position: top left, top left, top right, top right, bottom left, bottom left, bottom right, bottom right;
+  background-size: var(--hakoniwa-frame-corner-size) var(--hakoniwa-frame-corner-width), var(--hakoniwa-frame-corner-width) var(--hakoniwa-frame-corner-size), var(--hakoniwa-frame-corner-size) var(--hakoniwa-frame-corner-width), var(--hakoniwa-frame-corner-width) var(--hakoniwa-frame-corner-size), var(--hakoniwa-frame-corner-size) var(--hakoniwa-frame-corner-width), var(--hakoniwa-frame-corner-width) var(--hakoniwa-frame-corner-size), var(--hakoniwa-frame-corner-size) var(--hakoniwa-frame-corner-width), var(--hakoniwa-frame-corner-width) var(--hakoniwa-frame-corner-size);
+}
+
+.is-style-hakoniwa-frame-corner-02 {
+  background-image: linear-gradient(var(--hakoniwa-frame-corner-color), var(--hakoniwa-frame-corner-color)), linear-gradient(var(--hakoniwa-frame-corner-color), var(--hakoniwa-frame-corner-color)), linear-gradient(var(--hakoniwa-frame-corner-color), var(--hakoniwa-frame-corner-color)), linear-gradient(var(--hakoniwa-frame-corner-color), var(--hakoniwa-frame-corner-color));
+  background-position: top left, top left, bottom right, bottom right;
+  background-size: var(--hakoniwa-frame-corner-size) var(--hakoniwa-frame-corner-width), var(--hakoniwa-frame-corner-width) var(--hakoniwa-frame-corner-size), var(--hakoniwa-frame-corner-size) var(--hakoniwa-frame-corner-width), var(--hakoniwa-frame-corner-width) var(--hakoniwa-frame-corner-size);
+}
+
 .patterns-author-profile-01 .wp-block-post-author-biography {
   margin-inline: auto;
   inline-size: -moz-fit-content;

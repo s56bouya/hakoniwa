@@ -184,3 +184,9 @@ msgstr ""
 
 msgid "We could not find any results. You can give it another try through the search form below."
 msgstr ""
+
+msgid "Corner Brackets"
+msgstr ""
+
+msgid "Diagonal Brackets"
+msgstr ""
