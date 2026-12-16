@@ -37,6 +37,8 @@ class Register {
 
 		require_once 'featured-image.php';
 
+		require_once 'frame.php';
+
 		// heading
 		$this->register_blocks_styles( 'core/heading', $heading_array );
 
@@ -48,6 +50,7 @@ class Register {
 		$this->register_blocks_styles( 'core/group', $symbol_array );
 		$this->register_blocks_styles( 'core/group', $background_array );
 		$this->register_blocks_styles( 'core/group', $box_shadow_array );
+		$this->register_blocks_styles( 'core/group', $frame_array );
 
 		// image
 		$this->register_blocks_styles( 'core/image', $image_array );
